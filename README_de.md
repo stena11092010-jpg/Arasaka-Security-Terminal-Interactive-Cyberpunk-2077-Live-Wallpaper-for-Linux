@@ -47,9 +47,13 @@
    [Install]
    WantedBy=multi-user.target
    ```
-   4. Drücken Sie „Strg + O“
-      „Enter“
-      „Strg + X“
+4. Drücken Sie „Strg + O“
+   „Enter“
+   „Strg + X“
+5. Dann
+   ```bash
+     sudo systemctl enable arasaka-helper.service
+   ```
 ### 4. Hintergrundbild in den Einstellungen festlegen
   1) Rechtsklick auf den Desktop >> „Desktop und Hintergrundbild“
   2) Verwenden Sie dann diese Einstellungen: <img width="810" height="660" alt="Bild" src="https://github.com/user-attachments/assets/42ea9c6f-0358-42f9-a68c-05ded9249e93" />
