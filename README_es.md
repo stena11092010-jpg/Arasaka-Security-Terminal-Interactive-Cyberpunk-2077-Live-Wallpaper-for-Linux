@@ -47,9 +47,13 @@
    [Install]
    WantedBy=multi-user.target
    ```
-   4. Pulsa «Ctrl + O»
-      «Intro»
-      «Ctrl + X»
+4. Pulsa «Ctrl + O»
+   «Intro»
+   «Ctrl + X»
+5. Entonces
+   ```bash
+     sudo systemctl enable arasaka-helper.service
+   ```
 ### 4. Configura el fondo de pantalla en los ajustes
   1) Haz clic con el botón derecho del ratón en el escritorio >> «Escritorio y fondo de pantalla»
   2) A continuación, utiliza esta configuración: <img width="810" height="660" alt="imagen" src="https://github.com/user-attachments/assets/42ea9c6f-0358-42f9-a68c-05ded9249e93" />
