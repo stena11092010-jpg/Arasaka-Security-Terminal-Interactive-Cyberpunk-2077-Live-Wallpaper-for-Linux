@@ -47,9 +47,13 @@
    [Install]
    WantedBy=multi-user.target
    ```
-   4. Нажмите «Ctrl + O»
-      «Enter»
-      «Ctrl + X»
+4. Нажмите «Ctrl + O»
+   «Enter»
+   «Ctrl + X»
+5. Теперь:
+   ``` bash
+   sudo systemctl enable arasaka-helper.service
+   ```
 ### 4. Установите обои в настройках
   1) Щелкните правой кнопкой мыши по рабочему столу >> «Рабочий стол и обои»
   2) Затем используйте следующие настройки: <img width="810" height="660" alt="image" src="https://github.com/user-attachments/assets/42ea9c6f-0358-42f9-a68c-05ded9249e93" />
